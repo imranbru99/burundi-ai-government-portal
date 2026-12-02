@@ -1,0 +1,789 @@
+{
+  "name": "Burundi",
+  "slug": "burundi",
+  "iso2": "BI",
+  "accent": "#1EB53A",
+  "capital": "Gitega",
+  "officialName": "Republic of Burundi",
+  "tagline": "Gitega files of the Ntahontuye government, from the national ID to the HIV programme in public health",
+  "population": "~13 million (2025 estimate)",
+  "departmentsOnline": 13,
+  "languages": [
+    "Kirundi",
+    "French",
+    "English"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Public health is named with the fight against HIV/AIDS",
+    "The August 2025 cabinet replaced the earlier Ndirakobuca roster",
+    "Five provinces since 2025, not the old eighteen, are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-public-health-and-the-fight-against-hiv-aids",
+    "ministry-of-national-education-and-scientific-research",
+    "ministry-of-finance-budget-and-the-digital-economy",
+    "ministry-of-the-interior-community-development-and-public-security",
+    "ministry-of-national-defence-and-veteran-affairs",
+    "ministry-of-justice-human-rights-and-gender"
+  ],
+  "nationalFocus": "Ntahontuye's Gitega cabinet of 5 August 2025: public health and HIV, national education, and the five new provinces.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Commune",
+      "Colline"
+    ],
+    "regions": [
+      {
+        "name": "Buhumuza",
+        "districts": [
+          {
+            "name": "Cankuzo",
+            "areas": [
+              "Cankuzo",
+              "Muyinga"
+            ]
+          },
+          {
+            "name": "Muyinga",
+            "areas": [
+              "Muyinga",
+              "Cankuzo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bujumbura",
+        "districts": [
+          {
+            "name": "Bujumbura",
+            "areas": [
+              "Bujumbura",
+              "Bubanza"
+            ]
+          },
+          {
+            "name": "Bubanza",
+            "areas": [
+              "Bubanza",
+              "Bujumbura"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burunga",
+        "districts": [
+          {
+            "name": "Makamba",
+            "areas": [
+              "Makamba",
+              "Bururi"
+            ]
+          },
+          {
+            "name": "Bururi",
+            "areas": [
+              "Bururi",
+              "Makamba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Butanyerera",
+        "districts": [
+          {
+            "name": "Ngozi",
+            "areas": [
+              "Ngozi",
+              "Kayanza"
+            ]
+          },
+          {
+            "name": "Kayanza",
+            "areas": [
+              "Kayanza",
+              "Ngozi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gitega",
+        "districts": [
+          {
+            "name": "Gitega",
+            "areas": [
+              "Gitega",
+              "Karuzi"
+            ]
+          },
+          {
+            "name": "Karuzi",
+            "areas": [
+              "Karuzi",
+              "Gitega"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state. A prime minister coordinates the government. The 2018 constitution caps Hutu ministers at 60 percent, Tutsi ministers at 40 percent, and requires at least 30 percent women.",
+  "executive": "Verified 2 December 2026: President Évariste Ndayishimiye; Vice-President Prosper Bazombanza; Prime Minister Nestor Ntahontuye since 5 August 2025. Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS. François Havyarimana holds national education and scientific research. The cabinet list is the 5 August 2025 roster on the presidency site.",
+  "repoDescription": "Burundi portal for Nestor Ntahontuye's Gitega cabinet: public health and the HIV programme, and the five provinces created in 2025. By Imran Ahmed.",
+  "sources": [
+    "https://presidence.gov.bi/gouvernement-2/membres-du-gouvernement/",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-public-health-and-the-fight-against-hiv-aids",
+      "name": "Ministry of Public Health and the Fight against HIV/AIDS",
+      "description": "Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS in the 5 August 2025 cabinet. Treatment files and the vaccination card start here.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Carnet de santé",
+          "description": "Carnet de santé is filed with Ministry of Public Health and the Fight against HIV/AIDS. Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS in the 5 August 2025 cabinet. Treatment files and the vaccination card start here."
+        },
+        {
+          "name": "Dossier VIH",
+          "description": "Dossier VIH is filed with Ministry of Public Health and the Fight against HIV/AIDS. Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS in the 5 August 2025 cabinet. Treatment files and the vaccination card start here."
+        },
+        {
+          "name": "Certificat de vaccination",
+          "description": "Certificat de vaccination is filed with Ministry of Public Health and the Fight against HIV/AIDS. Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS in the 5 August 2025 cabinet. Treatment files and the vaccination card start here."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carnet de santé file, so Ministry of Public Health and the Fight against HIV/AIDS sends the applicant back.",
+        "Dossier VIH slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat de vaccination was issued without the stamp Ministry of Public Health and the Fight against HIV/AIDS requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Public Health and the Fight against HIV/AIDS will not open a Carnet de santé file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier VIH with the carte nationale d'identité until Ministry of Public Health and the Fight against HIV/AIDS marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de santé",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carnet de santé",
+              "body": "Fidèle Nkezabahizi holds public health and the fight against HIV/AIDS in the 5 August 2025 cabinet. Treatment files and the vaccination card start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carnet de santé form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carnet de santé receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-national-education-and-scientific-research",
+      "name": "Ministry of National Education and Scientific Research",
+      "description": "François Havyarimana holds national education and scientific research. School enrolment and the state exam are this desk.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Inscription scolaire",
+          "description": "Inscription scolaire is filed with Ministry of National Education and Scientific Research. François Havyarimana holds national education and scientific research. School enrolment and the state exam are this desk."
+        },
+        {
+          "name": "Diplôme d'État",
+          "description": "Diplôme d'État is filed with Ministry of National Education and Scientific Research. François Havyarimana holds national education and scientific research. School enrolment and the state exam are this desk."
+        },
+        {
+          "name": "Dossier enseignant",
+          "description": "Dossier enseignant is filed with Ministry of National Education and Scientific Research. François Havyarimana holds national education and scientific research. School enrolment and the state exam are this desk."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Inscription scolaire file, so Ministry of National Education and Scientific Research sends the applicant back.",
+        "Diplôme d'État slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier enseignant was issued without the stamp Ministry of National Education and Scientific Research requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of National Education and Scientific Research will not open a Inscription scolaire file from a phone photo alone.",
+        "Keep the stamped receipt for Diplôme d'État with the carte nationale d'identité until Ministry of National Education and Scientific Research marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription scolaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription scolaire",
+              "body": "François Havyarimana holds national education and scientific research. School enrolment and the state exam are this desk. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Inscription scolaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription scolaire receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance-budget-and-the-digital-economy",
+      "name": "Ministry of Finance, Budget and the Digital Economy",
+      "description": "Alain Ndikumana holds finance, the budget, and the digital economy. The tax office is the Office Burundais des Recettes.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Attestation OBR",
+          "description": "Attestation OBR is filed with Ministry of Finance, Budget and the Digital Economy. Alain Ndikumana holds finance, the budget, and the digital economy. The tax office is the Office Burundais des Recettes."
+        },
+        {
+          "name": "Déclaration fiscale",
+          "description": "Déclaration fiscale is filed with Ministry of Finance, Budget and the Digital Economy. Alain Ndikumana holds finance, the budget, and the digital economy. The tax office is the Office Burundais des Recettes."
+        },
+        {
+          "name": "Dossier budgétaire",
+          "description": "Dossier budgétaire is filed with Ministry of Finance, Budget and the Digital Economy. Alain Ndikumana holds finance, the budget, and the digital economy. The tax office is the Office Burundais des Recettes."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Attestation OBR file, so Ministry of Finance, Budget and the Digital Economy sends the applicant back.",
+        "Déclaration fiscale slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier budgétaire was issued without the stamp Ministry of Finance, Budget and the Digital Economy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Finance, Budget and the Digital Economy will not open a Attestation OBR file from a phone photo alone.",
+        "Keep the stamped receipt for Déclaration fiscale with the carte nationale d'identité until Ministry of Finance, Budget and the Digital Economy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attestation OBR",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Attestation OBR",
+              "body": "Alain Ndikumana holds finance, the budget, and the digital economy. The tax office is the Office Burundais des Recettes. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Attestation OBR form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Attestation OBR receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-interior-community-development-and-public-security",
+      "name": "Ministry of the Interior, Community Development and Public Security",
+      "description": "Léonidas Ndaruzaniye holds interior, community development, and public security. The national identity card starts here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "Carte nationale d'identité",
+          "description": "Carte nationale d'identité is filed with Ministry of the Interior, Community Development and Public Security. Léonidas Ndaruzaniye holds interior, community development, and public security. The national identity card starts here."
+        },
+        {
+          "name": "Certificat de résidence",
+          "description": "Certificat de résidence is filed with Ministry of the Interior, Community Development and Public Security. Léonidas Ndaruzaniye holds interior, community development, and public security. The national identity card starts here."
+        },
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is filed with Ministry of the Interior, Community Development and Public Security. Léonidas Ndaruzaniye holds interior, community development, and public security. The national identity card starts here."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carte nationale d'identité file, so Ministry of the Interior, Community Development and Public Security sends the applicant back.",
+        "Certificat de résidence slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Casier judiciaire was issued without the stamp Ministry of the Interior, Community Development and Public Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of the Interior, Community Development and Public Security will not open a Carte nationale d'identité file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat de résidence with the carte nationale d'identité until Ministry of the Interior, Community Development and Public Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte nationale d'identité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte nationale d'identité",
+              "body": "Léonidas Ndaruzaniye holds interior, community development, and public security. The national identity card starts here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carte nationale d'identité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte nationale d'identité receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-national-defence-and-veteran-affairs",
+      "name": "Ministry of National Defence and Veteran Affairs",
+      "description": "Marie Chantal Nijimbere holds national defence and veteran affairs. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Certificat de service",
+          "description": "Certificat de service is filed with Ministry of National Defence and Veteran Affairs. Marie Chantal Nijimbere holds national defence and veteran affairs. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier d'ancien combattant",
+          "description": "Dossier d'ancien combattant is filed with Ministry of National Defence and Veteran Affairs. Marie Chantal Nijimbere holds national defence and veteran affairs. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Habilitation défense",
+          "description": "Habilitation défense is filed with Ministry of National Defence and Veteran Affairs. Marie Chantal Nijimbere holds national defence and veteran affairs. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Certificat de service file, so Ministry of National Defence and Veteran Affairs sends the applicant back.",
+        "Dossier d'ancien combattant slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Habilitation défense was issued without the stamp Ministry of National Defence and Veteran Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of National Defence and Veteran Affairs will not open a Certificat de service file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier d'ancien combattant with the carte nationale d'identité until Ministry of National Defence and Veteran Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de service",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de service",
+              "body": "Marie Chantal Nijimbere holds national defence and veteran affairs. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Certificat de service form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de service receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-human-rights-and-gender",
+      "name": "Ministry of Justice, Human Rights and Gender",
+      "description": "Alfred Ahingejeje is keeper of the seals and holds justice, human rights, and gender.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Extrait de jugement",
+          "description": "Extrait de jugement is filed with Ministry of Justice, Human Rights and Gender. Alfred Ahingejeje is keeper of the seals and holds justice, human rights, and gender."
+        },
+        {
+          "name": "Plainte droits humains",
+          "description": "Plainte droits humains is filed with Ministry of Justice, Human Rights and Gender. Alfred Ahingejeje is keeper of the seals and holds justice, human rights, and gender."
+        },
+        {
+          "name": "Dossier genre",
+          "description": "Dossier genre is filed with Ministry of Justice, Human Rights and Gender. Alfred Ahingejeje is keeper of the seals and holds justice, human rights, and gender."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Extrait de jugement file, so Ministry of Justice, Human Rights and Gender sends the applicant back.",
+        "Plainte droits humains slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier genre was issued without the stamp Ministry of Justice, Human Rights and Gender requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Justice, Human Rights and Gender will not open a Extrait de jugement file from a phone photo alone.",
+        "Keep the stamped receipt for Plainte droits humains with the carte nationale d'identité until Ministry of Justice, Human Rights and Gender marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Extrait de jugement",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Extrait de jugement",
+              "body": "Alfred Ahingejeje is keeper of the seals and holds justice, human rights, and gender. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Extrait de jugement form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Extrait de jugement receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs-and-international-development",
+      "name": "Ministry of Foreign Affairs and International Development",
+      "description": "Édouard Bizimana holds foreign affairs and international development. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is filed with Ministry of Foreign Affairs and International Development. Édouard Bizimana holds foreign affairs and international development. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is filed with Ministry of Foreign Affairs and International Development. Édouard Bizimana holds foreign affairs and international development. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Note de visa",
+          "description": "Note de visa is filed with Ministry of Foreign Affairs and International Development. Édouard Bizimana holds foreign affairs and international development. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Enregistrement consulaire file, so Ministry of Foreign Affairs and International Development sends the applicant back.",
+        "Légalisation slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note de visa was issued without the stamp Ministry of Foreign Affairs and International Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Foreign Affairs and International Development will not open a Enregistrement consulaire file from a phone photo alone.",
+        "Keep the stamped receipt for Légalisation with the carte nationale d'identité until Ministry of Foreign Affairs and International Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Enregistrement consulaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Enregistrement consulaire",
+              "body": "Édouard Bizimana holds foreign affairs and international development. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Enregistrement consulaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Enregistrement consulaire receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-agriculture-and-livestock",
+      "name": "Ministry of Environment, Agriculture and Livestock",
+      "description": "Calinie Mbarushimana holds environment, agriculture, and livestock in one ministry.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Carte d'agriculteur",
+          "description": "Carte d'agriculteur is filed with Ministry of Environment, Agriculture and Livestock. Calinie Mbarushimana holds environment, agriculture, and livestock in one ministry."
+        },
+        {
+          "name": "Certificat vétérinaire",
+          "description": "Certificat vétérinaire is filed with Ministry of Environment, Agriculture and Livestock. Calinie Mbarushimana holds environment, agriculture, and livestock in one ministry."
+        },
+        {
+          "name": "Permis environnemental",
+          "description": "Permis environnemental is filed with Ministry of Environment, Agriculture and Livestock. Calinie Mbarushimana holds environment, agriculture, and livestock in one ministry."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Carte d'agriculteur file, so Ministry of Environment, Agriculture and Livestock sends the applicant back.",
+        "Certificat vétérinaire slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis environnemental was issued without the stamp Ministry of Environment, Agriculture and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Environment, Agriculture and Livestock will not open a Carte d'agriculteur file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat vétérinaire with the carte nationale d'identité until Ministry of Environment, Agriculture and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'agriculteur",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte d'agriculteur",
+              "body": "Calinie Mbarushimana holds environment, agriculture, and livestock in one ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Carte d'agriculteur form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte d'agriculteur receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-infrastructure-social-housing-transport-and-equipment",
+      "name": "Ministry of Infrastructure, Social Housing, Transport and Equipment",
+      "description": "Égide Nijimbere holds infrastructure, social housing, transport, and equipment. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Bus",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Permis de conduire",
+          "description": "Permis de conduire is filed with Ministry of Infrastructure, Social Housing, Transport and Equipment. Égide Nijimbere holds infrastructure, social housing, transport, and equipment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Dossier de logement social",
+          "description": "Dossier de logement social is filed with Ministry of Infrastructure, Social Housing, Transport and Equipment. Égide Nijimbere holds infrastructure, social housing, transport, and equipment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Rapport de route",
+          "description": "Rapport de route is filed with Ministry of Infrastructure, Social Housing, Transport and Equipment. Égide Nijimbere holds infrastructure, social housing, transport, and equipment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis de conduire file, so Ministry of Infrastructure, Social Housing, Transport and Equipment sends the applicant back.",
+        "Dossier de logement social slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rapport de route was issued without the stamp Ministry of Infrastructure, Social Housing, Transport and Equipment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Infrastructure, Social Housing, Transport and Equipment will not open a Permis de conduire file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier de logement social with the carte nationale d'identité until Ministry of Infrastructure, Social Housing, Transport and Equipment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de conduire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de conduire",
+              "body": "Égide Nijimbere holds infrastructure, social housing, transport, and equipment. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis de conduire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de conduire receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-public-service-labour-and-employment",
+      "name": "Ministry of the Public Service, Labour and Employment",
+      "description": "Gabriel Nizigama holds the public service, labour, and employment. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Users",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Dossier de fonction publique",
+          "description": "Dossier de fonction publique is filed with Ministry of the Public Service, Labour and Employment. Gabriel Nizigama holds the public service, labour, and employment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Plainte du travail",
+          "description": "Plainte du travail is filed with Ministry of the Public Service, Labour and Employment. Gabriel Nizigama holds the public service, labour, and employment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Offre d'emploi public",
+          "description": "Offre d'emploi public is filed with Ministry of the Public Service, Labour and Employment. Gabriel Nizigama holds the public service, labour, and employment. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Dossier de fonction publique file, so Ministry of the Public Service, Labour and Employment sends the applicant back.",
+        "Plainte du travail slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Offre d'emploi public was issued without the stamp Ministry of the Public Service, Labour and Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of the Public Service, Labour and Employment will not open a Dossier de fonction publique file from a phone photo alone.",
+        "Keep the stamped receipt for Plainte du travail with the carte nationale d'identité until Ministry of the Public Service, Labour and Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier de fonction publique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier de fonction publique",
+              "body": "Gabriel Nizigama holds the public service, labour, and employment. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Dossier de fonction publique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier de fonction publique receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mineral-resources-energy-industry-trade-and-tourism",
+      "name": "Ministry of Mineral Resources, Energy, Industry, Trade and Tourism",
+      "description": "Hassan Kibeya holds mines, energy, industry, trade, and tourism together. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Permis minier",
+          "description": "Permis minier is filed with Ministry of Mineral Resources, Energy, Industry, Trade and Tourism. Hassan Kibeya holds mines, energy, industry, trade, and tourism together. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Contrat d'électricité",
+          "description": "Contrat d'électricité is filed with Ministry of Mineral Resources, Energy, Industry, Trade and Tourism. Hassan Kibeya holds mines, energy, industry, trade, and tourism together. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence touristique",
+          "description": "Licence touristique is filed with Ministry of Mineral Resources, Energy, Industry, Trade and Tourism. Hassan Kibeya holds mines, energy, industry, trade, and tourism together. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Permis minier file, so Ministry of Mineral Resources, Energy, Industry, Trade and Tourism sends the applicant back.",
+        "Contrat d'électricité slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence touristique was issued without the stamp Ministry of Mineral Resources, Energy, Industry, Trade and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Mineral Resources, Energy, Industry, Trade and Tourism will not open a Permis minier file from a phone photo alone.",
+        "Keep the stamped receipt for Contrat d'électricité with the carte nationale d'identité until Ministry of Mineral Resources, Energy, Industry, Trade and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis minier",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis minier",
+              "body": "Hassan Kibeya holds mines, energy, industry, trade, and tourism together. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Permis minier form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis minier receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-youth-sports-and-culture",
+      "name": "Ministry of Youth, Sports and Culture",
+      "description": "Lydia Nsekera holds youth, sports, and culture. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Agrément de fédération",
+          "description": "Agrément de fédération is filed with Ministry of Youth, Sports and Culture. Lydia Nsekera holds youth, sports, and culture. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Programme jeunesse",
+          "description": "Programme jeunesse is filed with Ministry of Youth, Sports and Culture. Lydia Nsekera holds youth, sports, and culture. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Autorisation culturelle",
+          "description": "Autorisation culturelle is filed with Ministry of Youth, Sports and Culture. Lydia Nsekera holds youth, sports, and culture. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Agrément de fédération file, so Ministry of Youth, Sports and Culture sends the applicant back.",
+        "Programme jeunesse slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Autorisation culturelle was issued without the stamp Ministry of Youth, Sports and Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Youth, Sports and Culture will not open a Agrément de fédération file from a phone photo alone.",
+        "Keep the stamped receipt for Programme jeunesse with the carte nationale d'identité until Ministry of Youth, Sports and Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agrément de fédération",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Agrément de fédération",
+              "body": "Lydia Nsekera holds youth, sports, and culture. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Agrément de fédération form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Agrément de fédération receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communication-and-media",
+      "name": "Ministry of Communication and Media",
+      "description": "Evelyne Butoyi holds communication and media. Residents open the file in Gitega and must show the carte nationale d'identité.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Déclaration de presse",
+          "description": "Déclaration de presse is filed with Ministry of Communication and Media. Evelyne Butoyi holds communication and media. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Licence média",
+          "description": "Licence média is filed with Ministry of Communication and Media. Evelyne Butoyi holds communication and media. Residents open the file in Gitega and must show the carte nationale d'identité."
+        },
+        {
+          "name": "Plainte diffusion",
+          "description": "Plainte diffusion is filed with Ministry of Communication and Media. Evelyne Butoyi holds communication and media. Residents open the file in Gitega and must show the carte nationale d'identité."
+        }
+      ],
+      "commonIssues": [
+        "The carte nationale d'identité spelling does not match the Déclaration de presse file, so Ministry of Communication and Media sends the applicant back.",
+        "Licence média slots in Gitega fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Plainte diffusion was issued without the stamp Ministry of Communication and Media requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original carte nationale d'identité. Ministry of Communication and Media will not open a Déclaration de presse file from a phone photo alone.",
+        "Keep the stamped receipt for Licence média with the carte nationale d'identité until Ministry of Communication and Media marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration de presse",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Déclaration de presse",
+              "body": "Evelyne Butoyi holds communication and media. Residents open the file in Gitega and must show the carte nationale d'identité. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the carte nationale d'identité to the form",
+              "body": "The name and number on the carte nationale d'identité must match the Déclaration de presse form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Déclaration de presse receipt before you leave Gitega. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
